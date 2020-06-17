@@ -1,4 +1,4 @@
-# Setup
+# Initialization
 ```{r message=FALSE, warning=FALSE}
 if (!dir.exists('data')) dir.create('data')
 trainset.name <- 'GSE31210'
